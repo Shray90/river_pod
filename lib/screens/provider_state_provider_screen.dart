@@ -41,34 +41,37 @@ class ProviderStateProviderScreen extends StatelessWidget {
                 ),
               ),
               Card(
-                color: Colors.purple.shade600,
-                margin: const EdgeInsets.all(16.0),
+                color: Colors.white.withValues(alpha: 0.15),
+                elevation: 0,
+                margin: const EdgeInsets.symmetric(
+                  horizontal: 16.0,
+                  vertical: 8.0,
+                ),
                 child: Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 16.0),
+                  padding: const EdgeInsets.all(16.0),
                   child: Text(
-                    'Provider is used to expose a value, while StateProvider is a specialized provider that allows you to manage and update a simple piece of state.',
+                    'Provider is the most basic provider. It exposes a read-only value that cannot be changed from outside. Use it for constants, computed values, or dependency injection.',
                     style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                      fontSize: 18,
+                      fontSize: 14,
                       color: Colors.white,
-                      fontWeight: FontWeight.bold,
                     ),
                   ),
                 ),
               ),
               Card(
-                color: Colors.purple.shade600,
-                margin: const EdgeInsets.all(16.0),
+                color: Colors.white.withValues(alpha: 0.15),
+                elevation: 0,
+                margin: const EdgeInsets.symmetric(
+                  horizontal: 16.0,
+                  vertical: 8.0,
+                ),
                 child: Padding(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 16.0,
-                    vertical: 8.0,
-                  ),
+                  padding: const EdgeInsets.all(16.0),
                   child: Text(
-                    'State Provider is ideal for managing simple state like counters, toggles, or form inputs, providing a straightforward way to read and update the state.',
+                    'StateProvider is a provider that exposes a simple mutable state. It is ideal for storing simple values like int, bool, String, or enum that can be modified from outside.',
                     style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                      fontSize: 18,
+                      fontSize: 14,
                       color: Colors.white,
-                      fontWeight: FontWeight.bold,
                     ),
                   ),
                 ),
